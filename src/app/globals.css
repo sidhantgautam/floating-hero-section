@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+body {
+  background-color: white;
+  color: rgb(15 23 42); 
+  height: 100vh;
+}
+
+.dark body {
+  background-color: rgb(2 6 23); 
+  color: white;
+}
+
+button {
+  background-color: white;
+  color: rgb(15 23 42); 
+}
+
+.dark button {
+  background-color: rgb(2 6 23); 
+  color: white;
+}
+
+.para {
+  background-color: white;
+  color: rgb(15 23 42); 
+}
+
+.dark .para {
+  background-color: rgb(2 6 23); 
+  color: white;
+}
